@@ -1,6 +1,6 @@
 {
-    "generated_at": "2026-11-29T11:55:14Z",
-    "total": 148767,
+    "generated_at": "2026-11-30T13:38:19Z",
+    "total": 148837,
     "allowlist": 237,
     "local_additions": 7,
     "sources": {
@@ -8,21 +8,21 @@
             "url": "https://raw.githubusercontent.com/disposable-email-domains/disposable-email-domains/main/disposable_email_blocklist.conf",
             "homepage": "https://github.com/disposable-email-domains/disposable-email-domains",
             "trusted": true,
-            "entries": 10455,
-            "included": 10454
+            "entries": 10487,
+            "included": 10486
         },
         "eramitgupta/disposable-email": {
             "url": "https://raw.githubusercontent.com/eramitgupta/disposable-email/main/disposable_email.txt",
             "homepage": "https://github.com/eramitgupta/disposable-email",
             "trusted": false,
-            "entries": 148985,
-            "included": 148764
+            "entries": 149025,
+            "included": 148805
         }
     },
     "filtered": {
-        "public_suffix": 34,
-        "allowlisted": 89,
-        "popular": 67,
+        "public_suffix": 33,
+        "allowlisted": 87,
+        "popular": 69,
         "typo": 23,
         "artifact": 9
     },
